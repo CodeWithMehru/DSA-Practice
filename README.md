@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0864-image-overlap](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0864-image-overlap) |
+| [1459-apply-discount-every-n-orders](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1477-product-of-the-last-k-numbers) |
 | [1487-cinema-seat-allocation](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1487-cinema-seat-allocation) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
@@ -80,6 +81,7 @@
 |  |
 | ------- |
 | [1188-brace-expansion-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1188-brace-expansion-ii) |
+| [1459-apply-discount-every-n-orders](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1459-apply-discount-every-n-orders) |
 | [1487-cinema-seat-allocation](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1487-cinema-seat-allocation) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
@@ -266,6 +268,7 @@
 ## Design
 |  |
 | ------- |
+| [1459-apply-discount-every-n-orders](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1459-apply-discount-every-n-orders) |
 | [1477-product-of-the-last-k-numbers](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1477-product-of-the-last-k-numbers) |
 ## Data Stream
 |  |
