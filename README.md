@@ -38,6 +38,7 @@
 |  |
 | ------- |
 | [0866-rectangle-overlap](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0866-rectangle-overlap) |
+| [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1477-product-of-the-last-k-numbers) |
 | [1501-circle-and-rectangle-overlapping](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1501-circle-and-rectangle-overlapping) |
 | [1631-number-of-sub-arrays-with-odd-sum](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1631-number-of-sub-arrays-with-odd-sum) |
@@ -150,6 +151,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
@@ -157,11 +159,13 @@
 ## Combinatorics
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
 ## Number Theory
 |  |
 | ------- |
+| [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
 | [3702-maximum-subarray-with-equal-products](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3702-maximum-subarray-with-equal-products) |
 ## Minimax
@@ -286,4 +290,20 @@
 |  |
 | ------- |
 | [4105-smallest-unique-subarray](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4105-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
 <!---LeetCode Topics End-->
