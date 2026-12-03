@@ -229,6 +229,7 @@
 | ------- |
 | [1188-brace-expansion-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1188-brace-expansion-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1308-smallest-string-with-swaps) |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
@@ -245,6 +246,7 @@
 |  |
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1308-smallest-string-with-swaps) |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2347-count-nodes-equal-to-average-of-subtree) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3576-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -313,4 +315,16 @@
 |  |
 | ------- |
 | [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
+## Graph Theory
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Topological Sort
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
