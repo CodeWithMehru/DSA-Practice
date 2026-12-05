@@ -121,6 +121,7 @@
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [3625-stone-removal-game](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## String
 |  |
 | ------- |
@@ -142,6 +143,7 @@
 | [3349-maximum-length-substring-with-two-occurrences](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3349-maximum-length-substring-with-two-occurrences) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3576-find-subtree-sizes-after-changes) |
 | [3811-reverse-degree-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3811-reverse-degree-of-a-string) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4264-first-matching-character-from-both-ends) |
@@ -274,6 +276,7 @@
 | [1188-brace-expansion-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1188-brace-expansion-ii) |
 | [1298-reverse-substrings-between-each-pair-of-parentheses](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1298-reverse-substrings-between-each-pair-of-parentheses) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [3860-resulting-string-after-adjacent-removals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3860-resulting-string-after-adjacent-removals) |
 ## Bracket Sequences
 |  |
 | ------- |
