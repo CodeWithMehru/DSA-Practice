@@ -19,6 +19,7 @@
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2342-minimum-average-difference](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2342-minimum-average-difference) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
+| [2388-replace-elements-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2393-match-substring-after-replacement) |
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -93,6 +94,7 @@
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2388-replace-elements-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2393-match-substring-after-replacement) |
 | [3349-maximum-length-substring-with-two-occurrences](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3349-maximum-length-substring-with-two-occurrences) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3576-find-subtree-sizes-after-changes) |
@@ -124,6 +126,7 @@
 |  |
 | ------- |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2361-calculate-digit-sum-of-a-string) |
+| [2388-replace-elements-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2388-replace-elements-in-an-array) |
 | [3347-distribute-elements-into-two-arrays-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3347-distribute-elements-into-two-arrays-i) |
 | [3625-stone-removal-game](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3811-reverse-degree-of-a-string) |
