@@ -158,6 +158,7 @@
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4346-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
 | ------- |
@@ -221,6 +222,7 @@
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4264-first-matching-character-from-both-ends) |
+| [4346-subsequence-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4346-subsequence-after-one-replacement) |
 ## Union-Find
 |  |
 | ------- |
