@@ -34,6 +34,7 @@
 | [3831-find-x-value-of-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3831-find-x-value-of-array-i) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4080-smallest-missing-multiple-of-k) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4105-smallest-unique-subarray) |
 | [4256-construct-uniform-parity-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -56,6 +57,7 @@
 | [3702-maximum-subarray-with-equal-products](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3702-maximum-subarray-with-equal-products) |
 | [3831-find-x-value-of-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3831-find-x-value-of-array-i) |
 | [3918-check-divisibility-by-digit-sum-and-product](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3918-check-divisibility-by-digit-sum-and-product) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4245-count-commas-in-range](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4245-count-commas-in-range) |
 | [4248-count-commas-in-range-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4256-construct-uniform-parity-array-i) |
@@ -116,6 +118,7 @@
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -238,6 +241,7 @@
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
+| [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
 | ------- |
