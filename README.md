@@ -15,6 +15,7 @@
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1956-maximum-element-after-decreasing-and-rearranging](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1956-maximum-element-after-decreasing-and-rearranging) |
 | [2002-stone-game-viii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2002-stone-game-viii) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2342-minimum-average-difference](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2342-minimum-average-difference) |
@@ -73,6 +74,7 @@
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2002-stone-game-viii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2002-stone-game-viii) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
@@ -258,6 +260,7 @@
 |  |
 | ------- |
 | [0864-image-overlap](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0864-image-overlap) |
+| [2193-count-fertile-pyramids-in-a-land](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Tree
