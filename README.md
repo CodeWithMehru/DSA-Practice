@@ -15,6 +15,7 @@
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1956-maximum-element-after-decreasing-and-rearranging](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1956-maximum-element-after-decreasing-and-rearranging) |
 | [2002-stone-game-viii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2002-stone-game-viii) |
+| [2103-find-all-groups-of-farmland](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2212-removing-minimum-and-maximum-from-array) |
@@ -255,11 +256,13 @@
 | [1188-brace-expansion-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1188-brace-expansion-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [2103-find-all-groups-of-farmland](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2103-find-all-groups-of-farmland) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Matrix
 |  |
 | ------- |
 | [0864-image-overlap](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0864-image-overlap) |
+| [2103-find-all-groups-of-farmland](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2349-check-if-there-is-a-valid-parentheses-string-path](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2349-check-if-there-is-a-valid-parentheses-string-path) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -273,6 +276,7 @@
 | ------- |
 | [1308-smallest-string-with-swaps](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [2103-find-all-groups-of-farmland](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2103-find-all-groups-of-farmland) |
 | [2201-valid-arrangement-of-pairs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
 | [2347-count-nodes-equal-to-average-of-subtree](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2347-count-nodes-equal-to-average-of-subtree) |
 | [3576-find-subtree-sizes-after-changes](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3576-find-subtree-sizes-after-changes) |
