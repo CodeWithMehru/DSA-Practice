@@ -32,6 +32,7 @@
 | [3702-maximum-subarray-with-equal-products](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3702-maximum-subarray-with-equal-products) |
 | [3705-find-the-largest-almost-missing-integer](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3705-find-the-largest-almost-missing-integer) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3799-unique-3-digit-even-numbers](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3799-unique-3-digit-even-numbers) |
 | [3831-find-x-value-of-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3831-find-x-value-of-array-i) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -84,6 +85,7 @@
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3831-find-x-value-of-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3831-find-x-value-of-array-i) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Game Theory
@@ -208,6 +210,7 @@
 | [1725-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1725-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2002-stone-game-viii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2002-stone-game-viii) |
 | [2342-minimum-average-difference](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2342-minimum-average-difference) |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [4284-smallest-stable-index-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4285-smallest-stable-index-ii) |
 ## Zero-Sum Game
@@ -380,4 +383,8 @@
 |  |
 | ------- |
 | [2393-match-substring-after-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2393-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
