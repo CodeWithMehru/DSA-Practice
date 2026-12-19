@@ -15,6 +15,7 @@
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1956-maximum-element-after-decreasing-and-rearranging](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1956-maximum-element-after-decreasing-and-rearranging) |
 | [2002-stone-game-viii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2002-stone-game-viii) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2103-find-all-groups-of-farmland) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
@@ -155,6 +156,7 @@
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1954-replace-all-digits-with-characters) |
 | [2039-sum-game](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2039-sum-game) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2243-check-if-all-as-appears-before-all-bs) |
 | [2361-calculate-digit-sum-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2361-calculate-digit-sum-of-a-string) |
@@ -232,6 +234,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2879-minimum-changes-to-make-k-semi-palindromes](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2879-minimum-changes-to-make-k-semi-palindromes) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
