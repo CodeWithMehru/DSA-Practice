@@ -114,6 +114,7 @@
 | [3705-find-the-largest-almost-missing-integer](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3705-find-the-largest-almost-missing-integer) |
 | [3799-unique-3-digit-even-numbers](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3799-unique-3-digit-even-numbers) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4105-smallest-unique-subarray](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4105-smallest-unique-subarray) |
@@ -128,6 +129,7 @@
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2212-removing-minimum-and-maximum-from-array) |
 | [2559-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2559-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3742-maximum-number-of-items-from-sale-i) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Bit Manipulation
@@ -172,6 +174,7 @@
 | [3576-find-subtree-sizes-after-changes](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3576-find-subtree-sizes-after-changes) |
 | [3811-reverse-degree-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4264-first-matching-character-from-both-ends) |
@@ -225,6 +228,7 @@
 ## Counting
 |  |
 | ------- |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
 |  |
@@ -258,6 +262,7 @@
 | [3219-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3219-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3298-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3298-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
+| [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 ## Linked List
 |  |
