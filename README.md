@@ -50,6 +50,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0319-bulb-switcher) |
 | [0866-rectangle-overlap](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0866-rectangle-overlap) |
 | [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1477-product-of-the-last-k-numbers) |
@@ -406,4 +407,8 @@
 |  |
 | ------- |
 | [2227-sum-of-subarray-ranges](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2227-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
