@@ -51,6 +51,7 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [0866-rectangle-overlap](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0866-rectangle-overlap) |
 | [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
 | [1477-product-of-the-last-k-numbers](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1477-product-of-the-last-k-numbers) |
@@ -138,6 +139,7 @@
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1487-cinema-seat-allocation](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1487-cinema-seat-allocation) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
@@ -275,6 +277,7 @@
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1188-brace-expansion-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1188-brace-expansion-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
@@ -296,6 +299,7 @@
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1308-smallest-string-with-swaps](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1308-smallest-string-with-swaps) |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [2103-find-all-groups-of-farmland](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2103-find-all-groups-of-farmland) |
