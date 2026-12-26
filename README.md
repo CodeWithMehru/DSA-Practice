@@ -42,6 +42,7 @@
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
 | [4105-smallest-unique-subarray](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4105-smallest-unique-subarray) |
+| [4212-toggle-light-bulbs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4212-toggle-light-bulbs) |
 | [4230-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4230-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [4256-construct-uniform-parity-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4258-construct-uniform-parity-array-ii) |
@@ -122,6 +123,7 @@
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4080-smallest-missing-multiple-of-k) |
 | [4105-smallest-unique-subarray](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4105-smallest-unique-subarray) |
+| [4212-toggle-light-bulbs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4212-toggle-light-bulbs) |
 ## Greedy
 |  |
 | ------- |
@@ -152,6 +154,7 @@
 | [3625-stone-removal-game](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3625-stone-removal-game) |
 | [3811-reverse-degree-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3860-resulting-string-after-adjacent-removals) |
+| [4212-toggle-light-bulbs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4212-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -270,6 +273,7 @@
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4101-maximum-product-of-three-elements-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4101-maximum-product-of-three-elements-after-one-replacement) |
+| [4212-toggle-light-bulbs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4212-toggle-light-bulbs) |
 ## Linked List
 |  |
 | ------- |
