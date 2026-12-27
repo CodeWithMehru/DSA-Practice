@@ -72,6 +72,7 @@
 | [4248-count-commas-in-range-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4248-count-commas-in-range-ii) |
 | [4256-construct-uniform-parity-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4256-construct-uniform-parity-array-i) |
 | [4258-construct-uniform-parity-array-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4258-construct-uniform-parity-array-ii) |
+| [4275-traffic-signal-color](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4275-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -155,6 +156,7 @@
 | [3811-reverse-degree-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3811-reverse-degree-of-a-string) |
 | [3860-resulting-string-after-adjacent-removals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3860-resulting-string-after-adjacent-removals) |
 | [4212-toggle-light-bulbs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4275-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -187,6 +189,7 @@
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 | [4037-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4037-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [4264-first-matching-character-from-both-ends](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4264-first-matching-character-from-both-ends) |
+| [4275-traffic-signal-color](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4275-traffic-signal-color) |
 | [4346-subsequence-after-one-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4346-subsequence-after-one-replacement) |
 ## Sliding Window
 |  |
