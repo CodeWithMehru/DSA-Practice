@@ -48,6 +48,7 @@
 | [4258-construct-uniform-parity-array-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4258-construct-uniform-parity-array-ii) |
 | [4284-smallest-stable-index-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4285-smallest-stable-index-ii) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -233,6 +234,7 @@
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [4284-smallest-stable-index-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4284-smallest-stable-index-i) |
 | [4285-smallest-stable-index-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4285-smallest-stable-index-ii) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4330-minimum-lights-to-illuminate-a-road) |
 ## Zero-Sum Game
 |  |
 | ------- |
