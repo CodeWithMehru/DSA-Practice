@@ -36,6 +36,7 @@
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
 | [3799-unique-3-digit-even-numbers](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3799-unique-3-digit-even-numbers) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3831-find-x-value-of-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3831-find-x-value-of-array-i) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 | [4080-smallest-missing-multiple-of-k](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4080-smallest-missing-multiple-of-k) |
@@ -95,6 +96,7 @@
 | [3562-maximum-score-of-non-overlapping-intervals](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3562-maximum-score-of-non-overlapping-intervals) |
 | [3742-maximum-number-of-items-from-sale-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3742-maximum-number-of-items-from-sale-i) |
 | [3765-minimum-cost-to-divide-array-into-subarrays](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3765-minimum-cost-to-divide-array-into-subarrays) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3831-find-x-value-of-array-i](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3831-find-x-value-of-array-i) |
 | [4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4098-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Game Theory
@@ -146,6 +148,7 @@
 | [0672-bulb-switcher-ii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0672-bulb-switcher-ii) |
 | [1487-cinema-seat-allocation](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1487-cinema-seat-allocation) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 | [3870-minimum-moves-to-clean-the-classroom](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3870-minimum-moves-to-clean-the-classroom) |
 ## Simulation
 |  |
@@ -388,10 +391,12 @@
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
 | [2201-valid-arrangement-of-pairs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -424,4 +429,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
