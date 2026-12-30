@@ -17,6 +17,7 @@
 | [2002-stone-game-viii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2002-stone-game-viii) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2093-check-if-string-is-a-prefix-of-array) |
 | [2103-find-all-groups-of-farmland](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2103-find-all-groups-of-farmland) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2193-count-fertile-pyramids-in-a-land](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2193-count-fertile-pyramids-in-a-land) |
 | [2201-valid-arrangement-of-pairs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
 | [2212-removing-minimum-and-maximum-from-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2212-removing-minimum-and-maximum-from-array) |
@@ -115,6 +116,7 @@
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2340-total-appeal-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2340-total-appeal-of-a-string) |
 | [2388-replace-elements-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2388-replace-elements-in-an-array) |
 | [2393-match-substring-after-replacement](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2393-match-substring-after-replacement) |
@@ -175,6 +177,7 @@
 | [1954-replace-all-digits-with-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1954-replace-all-digits-with-characters) |
 | [2039-sum-game](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2039-sum-game) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2093-check-if-string-is-a-prefix-of-array) |
+| [2163-kth-distinct-string-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2184-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2184-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2191-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2191-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2243-check-if-all-as-appears-before-all-bs) |
@@ -245,6 +248,7 @@
 ## Counting
 |  |
 | ------- |
+| [2163-kth-distinct-string-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4020-lexicographically-smallest-permutation-greater-than-target](https://github.com/CodeWithMehru/DSA-Practice/tree/master/4020-lexicographically-smallest-permutation-greater-than-target) |
 ## Enumeration
