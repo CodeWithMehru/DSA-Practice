@@ -394,6 +394,7 @@
 |  |
 | ------- |
 | [1309-sort-items-by-groups-respecting-dependencies](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1309-sort-items-by-groups-respecting-dependencies) |
+| [1916-find-center-of-star-graph](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1916-find-center-of-star-graph) |
 | [2201-valid-arrangement-of-pairs](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2201-valid-arrangement-of-pairs) |
 | [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
