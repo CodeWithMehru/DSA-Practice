@@ -208,6 +208,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0278-first-bad-version) |
 | [1307-ugly-number-iii](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1307-ugly-number-iii) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [3375-kth-smallest-amount-with-single-denomination-combination](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3375-kth-smallest-amount-with-single-denomination-combination) |
@@ -438,4 +439,8 @@
 |  |
 | ------- |
 | [3826-maximum-profit-from-valid-topological-order-in-dag](https://github.com/CodeWithMehru/DSA-Practice/tree/master/3826-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/CodeWithMehru/DSA-Practice/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
