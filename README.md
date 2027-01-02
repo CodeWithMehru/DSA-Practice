@@ -115,6 +115,7 @@
 | [1487-cinema-seat-allocation](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1487-cinema-seat-allocation) |
 | [1573-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1573-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
+| [1904-second-largest-digit-in-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1904-second-largest-digit-in-a-string) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [2163-kth-distinct-string-in-an-array](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2163-kth-distinct-string-in-an-array) |
 | [2340-total-appeal-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2340-total-appeal-of-a-string) |
@@ -173,6 +174,7 @@
 | [1308-smallest-string-with-swaps](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1308-smallest-string-with-swaps) |
 | [1644-maximum-number-of-non-overlapping-substrings](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1644-maximum-number-of-non-overlapping-substrings) |
 | [1737-maximum-nesting-depth-of-the-parentheses](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1737-maximum-nesting-depth-of-the-parentheses) |
+| [1904-second-largest-digit-in-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1904-second-largest-digit-in-a-string) |
 | [1934-evaluate-the-bracket-pairs-of-a-string](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1934-evaluate-the-bracket-pairs-of-a-string) |
 | [1954-replace-all-digits-with-characters](https://github.com/CodeWithMehru/DSA-Practice/tree/master/1954-replace-all-digits-with-characters) |
 | [2039-sum-game](https://github.com/CodeWithMehru/DSA-Practice/tree/master/2039-sum-game) |
